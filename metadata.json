@@ -1,0 +1,6 @@
+{
+  "name": "NanoPulse Pro",
+  "description": "AI-driven SWCNT wearable biosensor telemetry dashboard for real-time dry-ECG, sweat glucose, electrolyte Na+, and Z-score anomaly detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

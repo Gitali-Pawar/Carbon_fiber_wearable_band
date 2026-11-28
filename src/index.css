@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom hairline scrollbar for telemetry log */
+.telemetry-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.telemetry-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.telemetry-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+.telemetry-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
